@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+dist-types-node
+*.tsbuildinfo
+.DS_Store
+*.local
+.vite
+.env
+.env.*
+!.env.example
+.gstack/
