@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <radialGradient id="iris" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6ec6ff"/>
+      <stop offset="55%" stop-color="#1976d2"/>
+      <stop offset="100%" stop-color="#0a2d5e"/>
+    </radialGradient>
+    <radialGradient id="sclera" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="85%" stop-color="#f1ece4"/>
+      <stop offset="100%" stop-color="#cdb89a"/>
+    </radialGradient>
+    <radialGradient id="pupil" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000"/>
+      <stop offset="100%" stop-color="#1a1a1a"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="#111"/>
+
+  <!-- sclera (white of eye) -->
+  <circle cx="400" cy="400" r="320" fill="url(#sclera)"/>
+
+  <!-- veins -->
+  <g stroke="#c0392b" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.85">
+    <path d="M120 380 q60 -20 120 0 q40 15 80 5"/>
+    <path d="M140 460 q70 30 140 10 q40 -10 70 0"/>
+    <path d="M680 380 q-60 -25 -130 -5 q-40 15 -80 5"/>
+    <path d="M660 470 q-70 25 -140 5 q-40 -10 -70 5"/>
+    <path d="M400 90 q-15 60 5 120"/>
+    <path d="M400 710 q15 -60 -5 -120"/>
+  </g>
+
+  <!-- iris -->
+  <circle cx="400" cy="400" r="170" fill="url(#iris)"/>
+  <!-- iris striations -->
+  <g stroke="#0d3a78" stroke-width="2" opacity="0.6">
+    <line x1="400" y1="240" x2="400" y2="280"/>
+    <line x1="400" y1="520" x2="400" y2="560"/>
+    <line x1="240" y1="400" x2="280" y2="400"/>
+    <line x1="520" y1="400" x2="560" y2="400"/>
+    <line x1="290" y1="290" x2="320" y2="320"/>
+    <line x1="510" y1="290" x2="480" y2="320"/>
+    <line x1="290" y1="510" x2="320" y2="480"/>
+    <line x1="510" y1="510" x2="480" y2="480"/>
+  </g>
+
+  <!-- pupil -->
+  <circle cx="400" cy="400" r="78" fill="url(#pupil)"/>
+
+  <!-- highlight -->
+  <ellipse cx="355" cy="355" rx="28" ry="20" fill="#ffffff" opacity="0.95"/>
+  <circle cx="430" cy="380" r="8" fill="#ffffff" opacity="0.7"/>
+
+  <!-- meme caption -->
+  <g font-family="Impact, 'Arial Black', sans-serif" font-weight="900"
+     text-anchor="middle" fill="#ffffff" stroke="#000000"
+     stroke-width="6" paint-order="stroke fill" letter-spacing="2">
+    <text x="400" y="100" font-size="78">HOLD YOUR PHONE</text>
+    <text x="400" y="755" font-size="78">CLOSER</text>
+  </g>
+</svg>
